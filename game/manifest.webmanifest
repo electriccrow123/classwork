@@ -1,0 +1,9 @@
+{
+  "name": "Project Deepwell",
+  "short_name": "Deepwell",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#0b0a10",
+  "theme_color": "#0b0a10"
+}

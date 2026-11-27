@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0a10">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.webmanifest">
+  <title>Project Deepwell</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="board" aria-label="Game board"></canvas>
+
+  <!-- ================= In-run HUD ================= -->
+  <div id="hud" hidden>
+    <header class="hud-top">
+      <button id="btn-menu" class="icon-btn" aria-label="Pause menu">☰</button>
+      <div class="hud-floor">
+        <div id="hud-floor-name">Floor 1</div>
+        <div id="hud-sub" class="muted small"></div>
+      </div>
+      <div class="hud-chips">
+        <span id="hud-mode" class="chip">Exploring</span>
+        <span id="hud-gold" class="chip gold">0 g</span>
+      </div>
+    </header>
+    <div id="turn-order" class="turn-order" hidden></div>
+    <div id="toasts" class="toasts" aria-live="polite"></div>
+    <div id="banner" class="banner" hidden><div class="banner-text"></div><div class="banner-sub"></div></div>
+
+    <footer class="hud-bottom">
+      <div id="hint" class="hint"></div>
+      <div class="hud-row">
+        <div id="unit-card" class="unit-card"></div>
+        <div class="actions">
+          <button id="btn-center" class="icon-btn" aria-label="Center on unit">◎</button>
+          <button id="btn-descend" class="btn accent" hidden>Descend ▼</button>
+          <button id="btn-end" class="btn primary" hidden>End Turn</button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ================= Main menu ================= -->
+  <section class="screen" id="screen-main">
+    <div class="panel title-panel">
+      <div class="logo">PROJECT<br><span>DEEPWELL</span></div>
+      <div class="muted tagline">Tactical roguelike · working title</div>
+      <div class="menu-buttons">
+        <button class="btn primary big" id="btn-continue" hidden>Continue</button>
+        <button class="btn primary big" data-go="newrun">New Run</button>
+        <button class="btn big" data-go="party">Party &amp; Roster</button>
+        <button class="btn big" data-go="settings">Settings</button>
+      </div>
+      <div id="continue-info" class="muted small"></div>
+    </div>
+  </section>
+
+  <!-- ================= New run ================= -->
+  <section class="screen" id="screen-newrun" hidden>
+    <div class="panel">
+      <h2>New Run</h2>
+      <label class="field-label" for="seed-input">Seed</label>
+      <div class="seed-row">
+        <input id="seed-input" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="24">
+        <button class="icon-btn" id="btn-seed-random" aria-label="Random seed">🎲</button>
+      </div>
+      <p class="muted small">The same seed always builds the same floors, loot and rolls. Share a seed to share a run.</p>
+      <button class="btn" id="btn-seed-daily">Use Daily Seed</button>
+      <div id="newrun-party" class="party-strip"></div>
+      <div class="menu-buttons">
+        <button class="btn primary big" id="btn-start">Descend</button>
+        <button class="btn" data-go="main">Back</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Party / roster ================= -->
+  <section class="screen" id="screen-party" hidden>
+    <div class="panel wide">
+      <h2>Party &amp; Roster</h2>
+      <p class="muted small" id="party-count"></p>
+      <div id="roster-grid" class="roster-grid"></div>
+      <div class="menu-buttons">
+        <button class="btn primary" data-go="back">Done</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Settings ================= -->
+  <section class="screen" id="screen-settings" hidden>
+    <div class="panel">
+      <h2>Settings</h2>
+      <div id="settings-list" class="settings-list"></div>
+      <div class="menu-buttons">
+        <button class="btn danger" id="btn-clear-save">Delete Saved Run</button>
+        <button class="btn primary" data-go="back">Done</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Pause ================= -->
+  <section class="screen dim" id="screen-pause" hidden>
+    <div class="panel">
+      <h2>Paused</h2>
+      <div id="pause-info" class="muted small"></div>
+      <div class="menu-buttons">
+        <button class="btn primary big" id="btn-resume">Resume</button>
+        <button class="btn" id="btn-bag">Bag</button>
+        <button class="btn" data-go="settings">Settings</button>
+        <button class="btn" id="btn-quit">Save &amp; Quit</button>
+        <button class="btn danger" id="btn-abandon">Abandon Run</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Bag ================= -->
+  <section class="screen dim" id="screen-bag" hidden>
+    <div class="panel">
+      <h2>Bag</h2>
+      <div id="bag-list" class="bag-list"></div>
+      <div class="menu-buttons">
+        <button class="btn primary" data-go="pause">Back</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= Game over ================= -->
+  <section class="screen dim" id="screen-gameover" hidden>
+    <div class="panel">
+      <h2 class="bad">Party Defeated</h2>
+      <div id="gameover-info" class="muted"></div>
+      <div class="menu-buttons">
+        <button class="btn primary big" id="btn-retry">Retry Same Seed</button>
+        <button class="btn" id="btn-to-main">Main Menu</button>
+      </div>
+    </div>
+  </section>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
