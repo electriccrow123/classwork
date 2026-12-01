@@ -1,0 +1,24 @@
+# Works with almost any game: watch the screen, chat, and (if you allow it)
+# press common keys. Copy this file to make a profile for your game.
+name: Generic game
+genre: unknown
+window_title: null        # part of the game window's title, e.g. "Stardew Valley"
+notes: >
+  Unknown game. Figure out what kind of game it is from the screen before acting.
+  Prefer talking and advising; only press keys when the player asks.
+modes: [advisor, shared]
+bindings:
+  forward: w
+  back: s
+  left: a
+  right: d
+  jump: space
+  sprint: shift
+  crouch: ctrl
+  interact: e
+  inventory: tab
+  map: m
+  menu: esc
+  attack: mouse1
+  aim: mouse2
+console: {}

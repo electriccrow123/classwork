@@ -1,0 +1,37 @@
+# Minecraft Java Edition in a world with cheats enabled.
+name: Minecraft (Java)
+genre: sandbox survival
+window_title: Minecraft
+notes: >
+  Block sandbox. Chat/commands open with "/" (commands) or "t" (chat).
+  Commands require cheats enabled in the world. Use @p for the nearest player.
+  For a real second player-character, run the demo bridge pattern with a server plugin.
+modes: [advisor, shared, director]
+bindings:
+  forward: w
+  back: s
+  left: a
+  right: d
+  jump: space
+  sprint: ctrl
+  sneak: shift
+  inventory: e
+  drop: q
+  chat: t
+  attack: mouse1
+  use: mouse2
+console:
+  open_key: "/"           # opens chat with the slash already typed
+  submit_key: enter
+  close_after: false       # enter closes the chat itself
+  open_delay: 0.25
+  allow:
+    - '^(give|summon|effect|title|tellraw|tp|time|weather|playsound|particle|advancement|xp|experience|enchant|setblock|fill|scoreboard)\b'
+  block:
+    - '^(stop|op|deop|ban|kick|whitelist|save-off|kill\s+@a|kill\s+@e(?!\[type))'
+console_examples:
+  - give @p minecraft:diamond_sword 1
+  - summon minecraft:zombie ~ ~ ~6
+  - title @a title {"text":"Quest: The Lost Lantern","color":"gold"}
+  - effect give @p minecraft:speed 30 1
+  - time set night

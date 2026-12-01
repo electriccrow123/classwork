@@ -1,0 +1,20 @@
+# Pairs with examples/demo_bridge_game.py: a tiny simulated game that speaks the
+# Copilot Bridge protocol, so you can see the companion control its own NPC
+# and run quests without owning any game. Use it as a template for real mods.
+name: Demo bridge game
+genre: top-down adventure (simulated)
+window_title: null
+notes: >
+  A simulated meadow world reached through the game bridge. You control your own
+  NPC "Sparrow" with adapter actions. The live game state tells you positions,
+  health and nearby things.
+modes: [companion, director, advisor]
+bindings: {}
+console:
+  prefix: ""
+console_examples:
+  - spawn slime 3
+  - give player potion
+adapter:
+  type: websocket
+  url: ws://127.0.0.1:8770/bridge

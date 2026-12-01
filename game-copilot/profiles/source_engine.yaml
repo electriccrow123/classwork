@@ -1,0 +1,33 @@
+# Half-Life 2 / Portal / Source engine games (launch with -console or enable it in options).
+name: Source engine game
+genre: first-person shooter / puzzle
+window_title: Half-Life 2
+notes: >
+  First-person Source engine game. ` opens the console. Most fun commands need
+  sv_cheats 1 first, which disables achievements - ask the player before using it.
+modes: [advisor, shared, director]
+bindings:
+  forward: w
+  back: s
+  left: a
+  right: d
+  jump: space
+  crouch: ctrl
+  use: e
+  reload: r
+  flashlight: f
+  attack: mouse1
+  attack2: mouse2
+console:
+  open_key: "`"
+  submit_key: enter
+  close_after: true
+  allow:
+    - '^(give|npc_create|ent_create|impulse|sv_cheats|god|buddha|notarget|host_timescale|ent_fire|say)\b'
+  block:
+    - '^(quit|exit|disconnect|kill|bind|unbindall|alias|exec)\b'
+console_examples:
+  - give weapon_crowbar
+  - npc_create npc_alyx        (spawn a companion)
+  - npc_create npc_headcrab
+  - host_timescale 0.5          (slow motion)

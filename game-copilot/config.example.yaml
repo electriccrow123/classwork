@@ -1,0 +1,37 @@
+# Copy to config.yaml and edit. Anything you leave out uses the defaults in copilot/config.py.
+
+companion:
+  name: Claude
+  personality: >
+    A friendly, curious co-op partner. Talks like a teammate, keeps remarks short
+    during action, celebrates wins, and never takes over the game unless asked.
+
+brain:
+  backend: ollama            # ollama | openai_compat | anthropic | scripted
+  model: qwen2.5vl:3b        # small local vision model (see README for options)
+  host: http://127.0.0.1:11434
+  heartbeat_seconds: 20      # check in even when nothing happens
+  min_think_interval: 2.5    # rate limit on model calls (lower = more reactive, more GPU)
+  use_vision: true
+
+  # Claude instead (needs ANTHROPIC_API_KEY in your environment, uses the internet):
+  # backend: anthropic
+  # model: claude-opus-5-5
+  # effort: low
+
+screen:
+  fps: 4                     # continuous capture rate
+  change_threshold: 0.06
+  filmstrip_frames: 3        # how many recent moments the model sees at once
+  max_side: 768
+
+audio:
+  stt_model: base.en         # tiny.en is lighter, small.en is more accurate
+
+control:
+  backend: auto              # auto | pydirectinput | pynput | dryrun
+  panic_key: f12
+  require_game_focus: true
+
+game:
+  profile: generic           # any file name from profiles/

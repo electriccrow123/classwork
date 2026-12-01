@@ -1,0 +1,54 @@
+# Skyrim / Fallout 3, New Vegas, 4 / Oblivion style games (PC).
+name: Bethesda RPG (Skyrim/Fallout)
+genre: open-world action RPG
+window_title: Skyrim       # change to "Fallout4" etc.
+notes: >
+  First/third person open-world RPG. The ` (grave) key opens the developer console.
+  Followers can be spawned with placeatme and given commands. Item and NPC ids
+  differ per game - use ones you are confident about or ask the player.
+  Achievements are disabled by console use in some versions - mention this once.
+modes: [advisor, shared, director]
+bindings:
+  forward: w
+  back: s
+  left: a
+  right: d
+  jump: space
+  sprint: alt
+  sneak: ctrl
+  activate: e
+  ready_weapon: r
+  menu: tab
+  journal: j
+  map: m
+  shout: z
+  attack: mouse1
+  block: mouse2
+  wait: t
+console:
+  open_key: "`"
+  close_key: "`"
+  submit_key: enter
+  open_delay: 0.4
+  close_after: true
+  allow:                    # regexes; anything else is refused
+    - '^player\.additem\b'
+    - '^player\.placeatme\b'
+    - '^player\.modav\b'
+    - '^player\.setav\b'
+    - '^(coc|cow)\b'
+    - '^set\s+timescale\b'
+    - '^fw\b'               # force weather
+    - '^tim\b'
+    - '^setstage\b'
+    - '^sqs?\b'
+  block:
+    - '^tgm\b'              # god mode spoils the fun unless the player asks
+    - '^killall\b'
+    - '^resetquest\b'
+console_examples:
+  - player.additem 0000000f 100   (give 100 gold)
+  - player.placeatme 00023a8a 1   (spawn a wolf)
+  - player.modav carryweight 50
+  - fw 000c8220                    (weather: storm)
+  - set timescale to 10

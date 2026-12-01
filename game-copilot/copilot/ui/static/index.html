@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game Copilot</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="who">
+    <div id="avatar" class="avatar" title="Companion status"></div>
+    <div>
+      <div id="name" class="name">Claude</div>
+      <div id="sub" class="sub">connecting...</div>
+    </div>
+  </div>
+  <button id="panic" class="panic" title="Release all keys, turn control off (also F12)">STOP</button>
+</header>
+
+<section class="controls">
+  <button class="tg" data-what="mic" title="Microphone (local Whisper)"><span>🎙</span>Mic</button>
+  <button class="tg" data-what="camera" title="Webcam so I can see you"><span>📷</span>Cam</button>
+  <button class="tg" data-what="screen" title="Watch the game screen continuously"><span>👁</span>Watch</button>
+  <button class="tg" data-what="voice" title="Speak replies out loud"><span>🔊</span>Voice</button>
+  <button class="tg" data-what="control" title="Let me press keys and move the mouse"><span>🎮</span>Control</button>
+  <button class="tg" data-what="console" title="Let me type console commands"><span>⌨</span>Console</button>
+  <button class="tg" data-what="pause" title="Pause my thinking"><span>⏸</span>Pause</button>
+</section>
+
+<section class="row">
+  <label>Game <select id="profile"></select></label>
+  <label>Mode <select id="mode"></select></label>
+</section>
+
+<section class="preview">
+  <img id="screen" alt="live view of the game screen">
+  <img id="cam" alt="webcam" class="cam hidden">
+  <div id="plan" class="plan hidden"></div>
+</section>
+
+<section id="quest" class="quest"></section>
+
+<main id="chat" class="chat" aria-live="polite"></main>
+
+<form id="form" class="composer">
+  <input id="input" autocomplete="off" placeholder="Talk to your co-player...">
+  <button>Send</button>
+</form>
+<footer>
+  <button id="newquest" class="link">✨ Make us a quest</button>
+  <span id="info" class="info"></span>
+</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+# core (required)
+aiohttp>=3.9
+numpy>=1.26
+Pillow>=10.0
+PyYAML>=6.0
+mss>=9.0                  # continuous screen capture
+
+# desktop window (recommended; falls back to your browser without it)
+pywebview>=5.0
+
+# game control
+pynput>=1.7               # keyboard/mouse + F12 panic hotkey (all platforms)
+pydirectinput>=1.0.4 ; sys_platform == "win32"   # scan-code input that DirectX games accept
+pygetwindow>=0.0.9 ; sys_platform == "win32"     # follow/focus-check the game window
+
+# voice in (mic -> local speech to text)
+sounddevice>=0.4
+faster-whisper>=1.0
+
+# camera
+opencv-python>=4.8
+
+# optional: Claude as the brain instead of a local model
+# anthropic>=0.75
