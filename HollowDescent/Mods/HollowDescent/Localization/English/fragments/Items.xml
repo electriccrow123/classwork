@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="utf-8"?>
+<contentList>
+  <!-- Items agent fragment: item names/descriptions (assigned on RootTemplates in the Toolkit)
+       and DisplayName/Description of item spells, statuses and passives (referenced directly from stats). -->
+  <!-- HD_D1_Weapon_ScrapCleaver DisplayName -->
+  <content contentuid="h557f710a6ba0c0bc0b1e3629ff9e0fb3g3671" version="1">Scrap Cleaver</content>
+  <!-- HD_D1_Weapon_ScrapCleaver Description -->
+  <content contentuid="h0eee8b44d1dee15104a3284b75bfff81g0f88" version="1">A blade hammered out of a foundry shutter. It holds an edge about as well as it holds a grudge: barely, but forever.</content>
+  <!-- HD_D1_Weapon_RivetDagger DisplayName -->
+  <content contentuid="hf892a5ca5201dc52db7982b6f7b7c486g59dd" version="1">Rivet Spike</content>
+  <!-- HD_D1_Weapon_RivetDagger Description -->
+  <content contentuid="hf80c0ce3f4e267533f5f226a2c1f7457g8954" version="1">A rivet the length of a forearm, ground to a point by a kobold with a lot of free time.</content>
+  <!-- HD_D2_Weapon_CapstalkStaff DisplayName -->
+  <content contentuid="h4cc96853ea48e49f5e5c8b4cf2e039a3gae08" version="1">Capstalk Staff</content>
+  <!-- HD_D2_Weapon_CapstalkStaff Description -->
+  <content contentuid="hfc4916df98dab759b952e9a43d40b9d6g7bee" version="1">The petrified stem of an undercroft mushroom. Faintly warm, faintly damp, entirely sturdy.</content>
+  <!-- HD_D2_Weapon_GravemossBow DisplayName -->
+  <content contentuid="h85168f3149653f074870ee9331d4cc96gf576" version="1">Gravemoss Shortbow</content>
+  <!-- HD_D2_Weapon_GravemossBow Description -->
+  <content contentuid="ha3ccd82c0d7223ee96798b63e41063b9g1f01" version="1">Strung with dried crypt-sinew and wrapped in moss that never quite stops growing.</content>
+  <!-- HD_D1_Weapon_Rustfang DisplayName -->
+  <content contentuid="hf65bb9e0580195f6c38ef3e7808b3e1cge548" version="1">Rustfang</content>
+  <!-- HD_D1_Weapon_Rustfang Description -->
+  <content contentuid="h0dd4d5fcb0b1a46fe809a93f97dc350bg484b" version="1">Every cut leaves a bloom of orange flakes. Armour struck by Rustfang remembers it.</content>
+  <!-- HD_D1_Weapon_FoundryMaul DisplayName -->
+  <content contentuid="h4f11438278ac13516a93250b619430c9g6488" version="1">Banked-Coal Maul</content>
+  <!-- HD_D1_Weapon_FoundryMaul Description -->
+  <content contentuid="h557453f727f0d9cef4c573d38094137dgc09e" version="1">The head is a hollow crucible still packed with embers that refuse to go out.</content>
+  <!-- HD_D1_Weapon_Slagspitter DisplayName -->
+  <content contentuid="hf67ed0545b2ca5bb1fcb1c857cec5cfcg23d4" version="1">Slagspitter</content>
+  <!-- HD_D1_Weapon_Slagspitter Description -->
+  <content contentuid="h722e9dbbdaa897a579e71f60a4b9e81fg0460" version="1">Its arrowheads are dipped in molten slag before each fight. Nobody remembers who keeps the slag hot.</content>
+  <!-- HD_D2_Weapon_Sporecutter DisplayName -->
+  <content contentuid="hf188cf9208915c07294b53e9578aad0bgdce0" version="1">Sporecutter Sickle</content>
+  <!-- HD_D2_Weapon_Sporecutter Description -->
+  <content contentuid="h34c3015623d8a4283e006903b10883ecg244f" version="1">Used by the cult to harvest glowcaps. The crescent edge weeps a pale, choking dust.</content>
+  <!-- HD_D2_Weapon_LanternrootStaff DisplayName -->
+  <content contentuid="h41f114acaa231d348385f7f201156becgad42" version="1">Lanternroot Staff</content>
+  <!-- HD_D2_Weapon_LanternrootStaff Description -->
+  <content contentuid="he07afe0da6ba05e963b6e50610960811g5f4d" version="1">A root that grew toward a lantern for three hundred years and finally learned to carry its light.</content>
+  <!-- HD_D2_Weapon_CryptNeedle DisplayName -->
+  <content contentuid="h8bfe0f54a51cee74338b130a6bd843f5g2619" version="1">Crypt Needle</content>
+  <!-- HD_D2_Weapon_CryptNeedle Description -->
+  <content contentuid="hbf268cdd9f123c3646d389760953352bg80d0" version="1">A mourner's rapier, blessed at a funeral nobody attended. It still knows what belongs in the ground.</content>
+  <!-- HD_D1_Weapon_Chainbreaker DisplayName -->
+  <content contentuid="hae13d1099e33b53d709f20646dbd9e2cga43f" version="1">Chainbreaker</content>
+  <!-- HD_D1_Weapon_Chainbreaker Description -->
+  <content contentuid="h48e39e9c403eda616a4586038fb4e1bdg484f" version="1">Forged from the bolt-cutters of a prisoner who escaped the Warrens. It has never once been held still.</content>
+  <!-- HD_D1_Weapon_EmberwrightHammer DisplayName -->
+  <content contentuid="h81af5a3a4bb41c245f418b75198c3f1bgf4cf" version="1">Emberwright's Hammer</content>
+  <!-- HD_D1_Weapon_EmberwrightHammer Description -->
+  <content contentuid="h36064fef125b8646aabefecacae685edgab7c" version="1">The tool of the last dwarven smith of the Rustworks. Strike the anvil once and the forge answers.</content>
+  <!-- HD_D2_Weapon_BiolumeLongbow DisplayName -->
+  <content contentuid="h35448d3b252a2feee4982ef710279879gb57b" version="1">Biolume Longbow</content>
+  <!-- HD_D2_Weapon_BiolumeLongbow Description -->
+  <content contentuid="h85c826795e875f0127a97660400c719bg4e50" version="1">Its arrows trail blue light and leave a stain of glowing spores that no shadow can hide.</content>
+  <!-- HD_D2_Weapon_Rotwhisper DisplayName -->
+  <content contentuid="h02153b46ba38e08d2f7b91a0a785426dgc86c" version="1">Rotwhisper</content>
+  <!-- HD_D2_Weapon_Rotwhisper Description -->
+  <content contentuid="hcbe73835b5e71daf9bcb383342def703g43ff" version="1">It murmurs about decay. Those it cuts begin, slowly, to agree.</content>
+  <!-- HD_D1_Weapon_TheLastLink DisplayName -->
+  <content contentuid="h9b893a99a09b39472fd3a01c8fd31923gf48c" version="1">The Last Link</content>
+  <!-- HD_D1_Weapon_TheLastLink Description -->
+  <content contentuid="h5eaf0be3334447d4923bf074d40a665dge4ca" version="1">Torn from the Warden of Chains as it fell. The final link of its jailer's chain still remembers every prisoner it held.</content>
+  <!-- HD_D2_Weapon_MyceliaHeartwood DisplayName -->
+  <content contentuid="h5e761fd32993da8ea42635d9c86b8d9bg2515" version="1">Heartwood of the Mother</content>
+  <!-- HD_D2_Weapon_MyceliaHeartwood Description -->
+  <content contentuid="hf2771e885eeb7a536df9cc60dbd9ca8dge369" version="1">Cut from the spore tree that Mother Mycelia became. Its rings count years of quiet, patient rot.</content>
+  <!-- HD_D1_Armor_ScrapmailVest DisplayName -->
+  <content contentuid="h54689e920857025fbd582feb8881ea99g27f4" version="1">Scrapmail Vest</content>
+  <!-- HD_D1_Armor_ScrapmailVest Description -->
+  <content contentuid="h139c10fde0c15dac81952bea3e862552gb5ba" version="1">Chain links salvaged from a dozen broken hoists. No two of them agree on a size.</content>
+  <!-- HD_D1_Armor_SootstainedLeathers DisplayName -->
+  <content contentuid="h48749fbd0aee93c589fc6328226e9fa8g2b69" version="1">Soot-Stained Leathers</content>
+  <!-- HD_D1_Armor_SootstainedLeathers Description -->
+  <content contentuid="h5a9adbb064462f65faa9883f22562bdfgc7ec" version="1">Foundry apron leather, cut and laced into armour. It smells of coal forever.</content>
+  <!-- HD_D1_Armor_RivetedBuckler DisplayName -->
+  <content contentuid="h10545ba9f7a826a977bfbd3c59087d5bg3b76" version="1">Riveted Hatch-Lid</content>
+  <!-- HD_D1_Armor_RivetedBuckler Description -->
+  <content contentuid="hf65eb6fef12976cad7756b21752d762dgb859" version="1">A maintenance hatch with a handle welded on. Surprisingly good at stopping things.</content>
+  <!-- HD_D2_Armor_CapmossBoots DisplayName -->
+  <content contentuid="hf72c1e986ec501c52951c1d739208ba8gab24" version="1">Capmoss Treads</content>
+  <!-- HD_D2_Armor_CapmossBoots Description -->
+  <content contentuid="haf64684f1586d643238ab0768091d344gafa1" version="1">Soles grown from spongy cap-moss. Silent on crypt stone, and they never slip.</content>
+  <!-- HD_D1_Armor_SlagwalkerBoots DisplayName -->
+  <content contentuid="hc70dcc389f2ba28a81edc65829d75dd1g423b" version="1">Slagwalker Boots</content>
+  <!-- HD_D1_Armor_SlagwalkerBoots Description -->
+  <content contentuid="h770b9911b7360805494a7cabfc3fb880gf687" version="1">Hobnailed with iron that was poured, not forged. The heat of the floor stays below them.</content>
+  <!-- HD_D1_Armor_LinkwardShield DisplayName -->
+  <content contentuid="heee52fe39932698b5b8bb424f89e7ef7ge782" version="1">Linkward Shield</content>
+  <!-- HD_D1_Armor_LinkwardShield Description -->
+  <content contentuid="hbb026ea97fa1d6d0a120d9fafb0921fegfac6" version="1">Its face is wrapped in a tight lattice of chain that catches blades and does not let go easily.</content>
+  <!-- HD_D1_Armor_OxidizedSaintAmulet DisplayName -->
+  <content contentuid="hec3811a62204a5e291779691838e14e4g2689" version="1">Medal of the Oxidized Saint</content>
+  <!-- HD_D1_Armor_OxidizedSaintAmulet Description -->
+  <content contentuid="h6baf8e64b2bf3ce85d5c11e76a65ee94g398b" version="1">A miners' patron saint, worn green by sweat and prayer. The rust has never touched the face.</content>
+  <!-- HD_D1_Armor_CogwheelBand DisplayName -->
+  <content contentuid="hd803573fbb311b7526724ae8069f1ae6g2a5b" version="1">Cogwheel Band</content>
+  <!-- HD_D1_Armor_CogwheelBand Description -->
+  <content contentuid="h9309c8714ff849913385e0d195e4da22g83ef" version="1">A tiny gear that still turns on its own, ticking faster whenever danger is near.</content>
+  <!-- HD_D2_Armor_LumencapHood DisplayName -->
+  <content contentuid="h7bf108d3ea04e6614628de48f8963c80g714b" version="1">Lumencap Hood</content>
+  <!-- HD_D2_Armor_LumencapHood Description -->
+  <content contentuid="h89cac16a9036dcf153d0bb8c75f59b79g9a3e" version="1">Lined with luminous gill-fungus. The wearer sees in the dark, and so, unfortunately, can everyone else.</content>
+  <!-- HD_D2_Armor_SporeweaveCloak DisplayName -->
+  <content contentuid="h3f7c69377696700d923b8fd6f4f40a54gb885" version="1">Sporeweave Cloak</content>
+  <!-- HD_D2_Armor_SporeweaveCloak Description -->
+  <content contentuid="h77e0b09b84bd21e17ba1d51b209e74b0g65d3" version="1">Woven by myconid hands from hyphae threads. It breathes in spores so you don't have to.</content>
+  <!-- HD_D2_Armor_DrownedChoirRing DisplayName -->
+  <content contentuid="hbc5827f2207590260e95f896c128f1bcg1c56" version="1">Ring of the Drowned Choir</content>
+  <!-- HD_D2_Armor_DrownedChoirRing Description -->
+  <content contentuid="ha9a0b8541fa0505bff63939166e2efafg6cdc" version="1">Pulled from a flooded ossuary. Hold it to your ear and you hear a hymn sung underwater.</content>
+  <!-- HD_D2_Armor_MycelialMantle DisplayName -->
+  <content contentuid="h4a94224cf5ea0c94a14bf5965d19067fg4c7a" version="1">Mycelial Mantle</content>
+  <!-- HD_D2_Armor_MycelialMantle Description -->
+  <content contentuid="h2fb5ead4c57d8d58de147b4921250b22g21c2" version="1">Living armour. It knits your wounds shut with fine white threads, and asks only for a little of your warmth.</content>
+  <!-- HD_D2_Armor_GlowrotGloves DisplayName -->
+  <content contentuid="h41c6bd9036268b4a7be868108ce9a85agb84d" version="1">Glowrot Gloves</content>
+  <!-- HD_D2_Armor_GlowrotGloves Description -->
+  <content contentuid="h53f268c3cd91927d7210ee99df25c36fgc009" version="1">Their fingertips leak a gentle green light, and anything you strike starts to rot from the bruise outward.</content>
+  <!-- HD_D2_Armor_SporewardenShield DisplayName -->
+  <content contentuid="h44a145113597815f2050a9b86763cea0g9a51" version="1">Sporewarden's Bulwark</content>
+  <!-- HD_D2_Armor_SporewardenShield Description -->
+  <content contentuid="hfc6fdabfc75c5b94cdeb5c49e62302f6g7e36" version="1">A shield grown, not built. Strike it and it exhales a cloud of choking spores into your face.</content>
+  <!-- HD_D1_Armor_ForgeheartAmulet DisplayName -->
+  <content contentuid="h5c92a5c3c5dfd427e24c61840d50cde4g1a16" version="1">Forgeheart Pendant</content>
+  <!-- HD_D1_Armor_ForgeheartAmulet Description -->
+  <content contentuid="h8331402d2ae7304cb926e10ab8c37488g52cf" version="1">A coal from the Rustworks' first fire, caged in iron. Your heartbeat keeps it lit.</content>
+  <!-- HD_D1_Armor_FoundryWarden_Helm DisplayName -->
+  <content contentuid="hf6e3629d9ca3183ed37502af1d28eb2fg74f1" version="1">Foundry-Warden Visor</content>
+  <!-- HD_D1_Armor_FoundryWarden_Helm Description -->
+  <content contentuid="h1f9b6c9fd7827653551fb3064f9ef7c6gdc92" version="1">Part of the Foundry-Warden set. A riveted visor with a slit no wider than a coin. The wardens watched the furnaces, and the furnaces watched back.</content>
+  <!-- HD_D1_Armor_FoundryWarden_Gauntlets DisplayName -->
+  <content contentuid="h3f948b7943e47997d05a0e4b5ffa1087gd528" version="1">Foundry-Warden Tongs</content>
+  <!-- HD_D1_Armor_FoundryWarden_Gauntlets Description -->
+  <content contentuid="h4a6a556c2f03cae8a8978d63ee84e821g45c1" version="1">Part of the Foundry-Warden set. Heavy gauntlets made to lift crucibles bare-handed.</content>
+  <!-- HD_D1_Armor_FoundryWarden_Cuirass DisplayName -->
+  <content contentuid="h6daf8837a2e59f91ef4cc136c9b8626bg2c10" version="1">Foundry-Warden Cuirass</content>
+  <!-- HD_D1_Armor_FoundryWarden_Cuirass Description -->
+  <content contentuid="hb1219b03f8e62f4e9edfde1f3adc0226g5fa0" version="1">Part of the Foundry-Warden set. Overlapping plates cut from cooling-vat lids, each stamped with a warden's number.</content>
+  <!-- HD_D2_Armor_SeedheartAmulet DisplayName -->
+  <content contentuid="h693ac21c6cd15f5a5790f43df23e284dga322" version="1">Seedheart of Mycelia</content>
+  <!-- HD_D2_Armor_SeedheartAmulet Description -->
+  <content contentuid="h4055ab4879812e0d9a980b23857816bdg0ddb" version="1">The last seed of Mother Mycelia, still beating. It wants to grow. Let it grow in you.</content>
+  <!-- HD_D1_Armor_WardensShackle DisplayName -->
+  <content contentuid="h3f0b7cf73d734a4a33d1ed7e25f3f524g2841" version="1">Warden's Shackle</content>
+  <!-- HD_D1_Armor_WardensShackle Description -->
+  <content contentuid="h2e91643dd96934354ef70923029b5398gfc36" version="1">An iron manacle shrunk to a ring. Whoever wears it is never truly moved against their will.</content>
+  <!-- HD_Potion_FoundryDraught DisplayName -->
+  <content contentuid="hca2a38a0fd529f93ced4c8e254a3144fge502" version="1">Foundry Draught</content>
+  <!-- HD_Potion_FoundryDraught Description -->
+  <content contentuid="hae92a8e047577e2fa0dedb9ac34412d1g846a" version="1">Tastes like hot iron and honey. Heals 2d4+2. The dwarves drank it between shifts.</content>
+  <!-- HD_Potion_GreaterFoundryDraught DisplayName -->
+  <content contentuid="h2729bae0b491a43c2be34eba1a59ef53gd23f" version="1">Crucible Draught</content>
+  <!-- HD_Potion_GreaterFoundryDraught Description -->
+  <content contentuid="he9ec7109459ad22e57662646525c541fg9051" version="1">Brewed in a crucible that once poured steel. Heals 4d4+4.</content>
+  <!-- HD_Potion_GlowcapTonic DisplayName -->
+  <content contentuid="h6cb7ea51492ffbc974fbd4af51e13bb7gd289" version="1">Glowcap Tonic</content>
+  <!-- HD_Potion_GlowcapTonic Description -->
+  <content contentuid="hfd2a66ec94710dd34c2cf68fd02e143bgfbd3" version="1">Pressed glowcap juice. Grants darkvision and poison resistance until a long rest. Your teeth will glow.</content>
+  <!-- HD_Elixir_Ironblood DisplayName -->
+  <content contentuid="hc6fcc68d2385e5ca04b4a4d509265b90ge984" version="1">Elixir of Ironblood</content>
+  <!-- HD_Elixir_Ironblood Description -->
+  <content contentuid="h9b3291d18f0fbe7d8072814946d56d7eg377d" version="1">Thick as molten metal and twice as heavy going down. +1 AC and +5 maximum HP until long rest.</content>
+  <!-- HD_Elixir_Sporesight DisplayName -->
+  <content contentuid="hbae6c7cb84b49c6391d0ab8454e23d37gfe59" version="1">Elixir of Sporesight</content>
+  <!-- HD_Elixir_Sporesight Description -->
+  <content contentuid="hb1ca90e2a571e53042efcb64036ed805g72f7" version="1">Brewed from the eyes of a mushroom that sees in every direction. Advantage on Perception until long rest.</content>
+  <!-- HD_Scroll_BindingChain DisplayName -->
+  <content contentuid="h9a57aa0b13b72839d9ba36d08abf2d22g9e14" version="1">Scroll of Binding Chains</content>
+  <!-- HD_Scroll_BindingChain Description -->
+  <content contentuid="h8b50cd5ef0522411d11c61b671723c57g34fb" version="1">Read aloud and rust-red chains burst from the floor to bind one creature (Strength save).</content>
+  <!-- HD_Scroll_SporeBloom DisplayName -->
+  <content contentuid="hfc30a1fa61970650ce89499a2c296f93g20d8" version="1">Scroll of Spore Bloom</content>
+  <!-- HD_Scroll_SporeBloom Description -->
+  <content contentuid="he1ba923ad41cc97fc035cc214de86640gcf45" version="1">A spore-dusted page. Reading it scatters a choking bloom over the target area (Constitution save).</content>
+  <!-- HD_Scroll_LanternWard DisplayName -->
+  <content contentuid="h453e04a8f7642e4f298878ae180ec37ag906e" version="1">Scroll of the Lantern Ward</content>
+  <!-- HD_Scroll_LanternWard Description -->
+  <content contentuid="h372fa3c76fb5797b84b858809f7ed917g4650" version="1">A prayer from the Lantern Stair. Grants an ally 6 temporary hit points and a steady light.</content>
+  <!-- HD_Grenade_SlagFlask DisplayName -->
+  <content contentuid="h76ad163c017c989fdf96dda5744f81e8g14c4" version="1">Slag Flask</content>
+  <!-- HD_Grenade_SlagFlask Description -->
+  <content contentuid="h4107b69e45e38cfa082e46206e7212a9gf5c8" version="1">A clay flask of molten slag. Throw it and step back. 2d4 fire in a small burst.</content>
+  <!-- HD_Grenade_RustBomb DisplayName -->
+  <content contentuid="h71a8377dc7a26c8c89e6138681a0a078g5f42" version="1">Rust Bomb</content>
+  <!-- HD_Grenade_RustBomb Description -->
+  <content contentuid="h2b7391eaf40aa964666a8398c2d2e0a9g1e94" version="1">A jar of ravenous rust-ooze. It eats armour first: 2d4 acid, and struck creatures are Corroded.</content>
+  <!-- HD_Grenade_SporePod DisplayName -->
+  <content contentuid="ha3576cf580f564e5ed480cd844a2347ag392d" version="1">Spore Pod</content>
+  <!-- HD_Grenade_SporePod Description -->
+  <content contentuid="hd2e1f8d8b7e967b61a7a80708c6b29fdgcd9a" version="1">A ripe puffball. Bursts into a poisonous cloud: 1d6 poison and Poisoned on a failed Constitution save.</content>
+  <!-- HD_Grenade_GraveSalt DisplayName -->
+  <content contentuid="h607845964930485fae3a4f7b48424a13g61b7" version="1">Grave-Salt Pouch</content>
+  <!-- HD_Grenade_GraveSalt Description -->
+  <content contentuid="h15d10a6a8cdba213e214bc040c54f689g1db3" version="1">Salt from a consecrated crypt. Thrown, it burns undead for 2d6 radiant damage.</content>
+  <!-- HD_Object_HollowShard DisplayName -->
+  <content contentuid="h0756615e943cafcd7aa58c52a54f2257g5107" version="1">Hollow Shard</content>
+  <!-- HD_Object_HollowShard Description -->
+  <content contentuid="ha0599d0f69a22993ededf61004f3f6c8gd2e8" version="1">A splinter of the labyrinth's own heart. Spend it at the meta-altar on the Lantern Stair. It is warm, and it hums when you go deeper.</content>
+  <!-- HD_Object_WardensRustedKey DisplayName -->
+  <content contentuid="h277c16d60a865ec30d1dd72e03260a35g327e" version="1">Warden's Rusted Key</content>
+  <!-- HD_Object_WardensRustedKey Description -->
+  <content contentuid="hb48b56611c030ca15528bfdcc7ab30f1gd095" version="1">A key as long as a forearm. It opens the boss gate of the Rustworks Warrens, and nothing else, ever.</content>
+  <!-- HD_Object_SporeheartSeed DisplayName -->
+  <content contentuid="h28599e6b947f64c74dd8351ca15e3184gaaef" version="1">Sporeheart Seed</content>
+  <!-- HD_Object_SporeheartSeed Description -->
+  <content contentuid="hb7b4544190e4116a3bc09100815749a2gc10d" version="1">A pulsing seed that the roots of the Undercroft part for. It opens Mother Mycelia's grove.</content>
+  <!-- HD_Object_ShrineToken DisplayName -->
+  <content contentuid="hc9f4db1bed0d0e9932966307201fd46eg0e73" version="1">Ember Votive</content>
+  <!-- HD_Object_ShrineToken Description -->
+  <content contentuid="h070988fb5e409e1d3b9e637b50b464d6g22af" version="1">A token left at a rest shrine. Offer it at any shrine to receive a boon until your next long rest.</content>
+  <!-- HD_Shout_StokeTheForge DisplayName -->
+  <content contentuid="hc58ad9649cdb20011797f6b554f565c2gf732" version="1">Stoke the Forge</content>
+  <!-- HD_Shout_StokeTheForge Description -->
+  <content contentuid="h23f94368b49a93e2deaa8206c2ba41c1gd7a9" version="1">Your weapon attacks deal an extra 1d4 Fire damage for 2 turns.</content>
+  <!-- HD_Target_BindingChain DisplayName -->
+  <content contentuid="h92b51af9d4f0e75f204ee07842e673f0g0a48" version="1">Binding Chain</content>
+  <!-- HD_Target_BindingChain Description -->
+  <content contentuid="h097c9634a62577008249926f197d5b17g7dfd" version="1">Rusted chains erupt around a creature. It must succeed a Strength saving throw or be Chain-Bound for 2 turns.</content>
+  <!-- HD_Projectile_SporeBolt DisplayName -->
+  <content contentuid="h957d30b1a38182193e1a3858f8a33b8aga3ea" version="1">Spore Bolt</content>
+  <!-- HD_Projectile_SporeBolt Description -->
+  <content contentuid="h3c1d8e2864ad6f3d041a5747ea3ecdc6g875d" version="1">Hurl a glowing knot of spores: 1d8 Poison damage.</content>
+  <!-- HD_Target_SporeBloom DisplayName -->
+  <content contentuid="h15e6dd7fb6a489718dad83f80301cc0dga9ee" version="1">Spore Bloom</content>
+  <!-- HD_Target_SporeBloom Description -->
+  <content contentuid="h4ccfb63e9e11c15681237826832e8703g3e40" version="1">A bloom of spores bursts at a point within 18m. Creatures in 3m take 2d6 Poison and are Poisoned for 2 turns (Constitution save halves and negates Poisoned).</content>
+  <!-- HD_Target_LanternWard DisplayName -->
+  <content contentuid="h5ce4e3daa0ae6891f98d85e270f5f397g9514" version="1">Lantern Ward</content>
+  <!-- HD_Target_LanternWard Description -->
+  <content contentuid="hb37e5a49699bfd3c67f48b5148ea0df5g22b2" version="1">Bless an ally with 6 temporary hit points and a lantern's light until long rest.</content>
+  <!-- HD_Shout_Consume_FoundryDraught DisplayName -->
+  <content contentuid="h2919388a1a0922ee24ea4192cccdb2ddgc44a" version="1">Drink Foundry Draught</content>
+  <!-- HD_Shout_Consume_FoundryDraught Description -->
+  <content contentuid="h92fcd6642fb9290fc3417d12398b256dg4d2c" version="1">Regain 2d4+2 hit points.</content>
+  <!-- HD_Shout_Consume_GreaterFoundryDraught DisplayName -->
+  <content contentuid="h08b3a749d28b8c0776f397c8c7650bb9g4953" version="1">Drink Crucible Draught</content>
+  <!-- HD_Shout_Consume_GreaterFoundryDraught Description -->
+  <content contentuid="h42918e20fa2b350c21575a96c6216c4cgb307" version="1">Regain 4d4+4 hit points.</content>
+  <!-- HD_Shout_Consume_GlowcapTonic DisplayName -->
+  <content contentuid="hd170b123e6c610fbe1e045106a59e5afg576e" version="1">Drink Glowcap Tonic</content>
+  <!-- HD_Shout_Consume_GlowcapTonic Description -->
+  <content contentuid="h0f6b1ef19fa4ff5a745fd1986c80b95bgc65c" version="1">Gain darkvision and Poison resistance until long rest.</content>
+  <!-- HD_Shout_Consume_Ironblood DisplayName -->
+  <content contentuid="ha8e4157f1dbeb855541ee4bfe4f87e9fg0dcf" version="1">Drink Elixir of Ironblood</content>
+  <!-- HD_Shout_Consume_Ironblood Description -->
+  <content contentuid="hffe0c23a62fe9ad6741906d2373a8176gf4ef" version="1">Gain +1 AC and +5 maximum hit points until long rest.</content>
+  <!-- HD_Shout_Consume_Sporesight DisplayName -->
+  <content contentuid="h14cd72bc794e036118dcb2cc1355ed87g3815" version="1">Drink Elixir of Sporesight</content>
+  <!-- HD_Shout_Consume_Sporesight Description -->
+  <content contentuid="h8aff34eb333fae9df9706d67ce0b06cagb502" version="1">Gain Advantage on Perception checks until long rest.</content>
+  <!-- HD_Projectile_Throw_SlagFlask DisplayName -->
+  <content contentuid="h3c30a373dd1cc3cd5bb0b6dc7337eda1g66e6" version="1">Throw Slag Flask</content>
+  <!-- HD_Projectile_Throw_SlagFlask Description -->
+  <content contentuid="h15599718d52907159847d0390942182eg2537" version="1">Deal 2d4 Fire damage in a 2m radius.</content>
+  <!-- HD_Projectile_Throw_RustBomb DisplayName -->
+  <content contentuid="h0cde5c9d38bfa34b76e9240bcb6f2df3g257a" version="1">Throw Rust Bomb</content>
+  <!-- HD_Projectile_Throw_RustBomb Description -->
+  <content contentuid="h03bc3eb002e843063665b339138c689ag27bf" version="1">Deal 2d4 Acid damage in a 2m radius; struck creatures are Corroded.</content>
+  <!-- HD_Projectile_Throw_SporePod DisplayName -->
+  <content contentuid="hdf3004702d69fcc00fb5d155d67b79bcg9032" version="1">Throw Spore Pod</content>
+  <!-- HD_Projectile_Throw_SporePod Description -->
+  <content contentuid="hde7837652a4721e9cf0a3d8cc4c845b7g05b2" version="1">Deal 1d6 Poison damage in a 3m radius; Poisoned on a failed Constitution save.</content>
+  <!-- HD_Projectile_Throw_GraveSalt DisplayName -->
+  <content contentuid="h3d105e90da4fd40bbcd76637cba49d68gaa7f" version="1">Throw Grave-Salt</content>
+  <!-- HD_Projectile_Throw_GraveSalt Description -->
+  <content contentuid="h67289e51547a916cf7f65277f64754eag7e5f" version="1">Deal 2d6 Radiant damage to undead in a 2m radius.</content>
+  <!-- HD_Status_Stoked DisplayName -->
+  <content contentuid="hbaa500d1ff12f2d6694a0ceacf7b1ae0gbdc3" version="1">Stoked</content>
+  <!-- HD_Status_Stoked Description -->
+  <content contentuid="h984df92d6ea2dc2099077bed59edd145g6ad2" version="1">Weapon attacks deal an extra 1d4 Fire damage.</content>
+  <!-- HD_Status_ChainBound DisplayName -->
+  <content contentuid="he3d74188fc1858cb7ea912d72787f697gf2d6" version="1">Chain-Bound</content>
+  <!-- HD_Status_ChainBound Description -->
+  <content contentuid="heda84739eefacaf68c19f21c2c80228bgd93d" version="1">Bound by rusted chains: cannot move, attacks against it have Advantage and its attacks have Disadvantage.</content>
+  <!-- HD_Status_Glowmarked DisplayName -->
+  <content contentuid="h1dfa3816605b80c2a79015e15ab38c6bgfca7" version="1">Glowmarked</content>
+  <!-- HD_Status_Glowmarked Description -->
+  <content contentuid="h77a773f20ad9bb61967175f9e7c1a77eg4a9a" version="1">Glowing spores cling to this creature: -1 AC and it cannot benefit from being Invisible.</content>
+  <!-- HD_Status_Rotting DisplayName -->
+  <content contentuid="h9daa30f9663e0e032396ea641fe5a7d7g53b2" version="1">Rotting</content>
+  <!-- HD_Status_Rotting Description -->
+  <content contentuid="h8ae5781b837a3b982bcdff2547e35a49g5a40" version="1">Takes 1d4 Necrotic damage at the start of each turn.</content>
+  <!-- HD_Status_SporeChoked DisplayName -->
+  <content contentuid="h3333a09089fa1490a01de1ff4b54f9fbg46e2" version="1">Spore-Choked</content>
+  <!-- HD_Status_SporeChoked Description -->
+  <content contentuid="h4cf65f95459795d5b377cd1985e20df1gfeaa" version="1">Choking spores: Disadvantage on attack rolls.</content>
+  <!-- HD_Status_GlowcapTonic DisplayName -->
+  <content contentuid="hc7d4659645e5b08e21dee95013d8439egcadd" version="1">Glowcap Tonic</content>
+  <!-- HD_Status_GlowcapTonic Description -->
+  <content contentuid="hbe691d8c1673efd33afd3d42ff2c50c2gd8a2" version="1">Darkvision 12m and resistance to Poison damage.</content>
+  <!-- HD_Status_Ironblood DisplayName -->
+  <content contentuid="h3219c138bc88703a8248b69117036bb0g6496" version="1">Ironblood</content>
+  <!-- HD_Status_Ironblood Description -->
+  <content contentuid="hd53e660d03d7b8def7983623ed16851eg5f9c" version="1">+1 Armour Class and +5 maximum hit points.</content>
+  <!-- HD_Status_Sporesight DisplayName -->
+  <content contentuid="he897302008809396f79a4949ab22174bg3a47" version="1">Sporesight</content>
+  <!-- HD_Status_Sporesight Description -->
+  <content contentuid="h9cd793748dba7b92175cd1c831d3b7b5g1d6c" version="1">Advantage on Perception checks.</content>
+  <!-- HD_Status_LanternWard DisplayName -->
+  <content contentuid="hc7b45b007ea6956dcba198cec84d2e1dgd628" version="1">Lantern Ward</content>
+  <!-- HD_Status_LanternWard Description -->
+  <content contentuid="ha5225b9df1d5b354dcf2cf8677b27bcege36d" version="1">6 temporary hit points and a steady light.</content>
+  <!-- HD_Status_FW_Helm DisplayName -->
+  <content contentuid="ha04b497839dd65b7428e9626e8635e4eg3fc0" version="1">Foundry-Warden (Helm)</content>
+  <!-- HD_Status_FW_Helm Description -->
+  <content contentuid="h3aa4f818126ea39dda5eb773698f1634g50b7" version="1">Hidden set-piece marker for the Foundry-Warden set.</content>
+  <!-- HD_Status_FW_Gauntlets DisplayName -->
+  <content contentuid="h444f2b45f460ffe15c976dfa89bbb1d1g29c1" version="1">Foundry-Warden (Gauntlets)</content>
+  <!-- HD_Status_FW_Gauntlets Description -->
+  <content contentuid="h95459ba9625dd2667c6f8b220d3eb29dg9dc7" version="1">Hidden set-piece marker for the Foundry-Warden set.</content>
+  <!-- HD_Status_FW_Cuirass DisplayName -->
+  <content contentuid="h49a5dba8ba6858a2ffa07324124b80f7g6e08" version="1">Foundry-Warden (Cuirass)</content>
+  <!-- HD_Status_FW_Cuirass Description -->
+  <content contentuid="h5ab8a189f7b552e875adb7811f8b8371g59b2" version="1">Hidden set-piece marker for the Foundry-Warden set.</content>
+  <!-- HD_Status_FoundryWarden_Retort DisplayName -->
+  <content contentuid="h7bea7bc1492ba2934f408a36ce290538gfd07" version="1">Iron Retort</content>
+  <!-- HD_Status_FoundryWarden_Retort Description -->
+  <content contentuid="h48bf755ee1a33659ccf9ee242abbea4fgab98" version="1">Struck the Foundry-Warden and was scorched: 1d4 Fire damage at the start of turn and -1 AC.</content>
+  <!-- HD_Status_Sporemother DisplayName -->
+  <content contentuid="h873f943a25af7410de9efa6557a936c7gc028" version="1">Mother's Embrace</content>
+  <!-- HD_Status_Sporemother Description -->
+  <content contentuid="hbf96f32128256eba5e0d6902b0739afcgfd50" version="1">Regain 2 hit points at the start of each turn.</content>
+  <!-- HD_Status_ShrineBoon_Ember DisplayName -->
+  <content contentuid="hd7cb29fc9e5b0c81626f73c07628fc35g41a2" version="1">Boon of the Ember</content>
+  <!-- HD_Status_ShrineBoon_Ember Description -->
+  <content contentuid="h02a1b3a6fd564cf5c8bed05f407a9fa4gdc89" version="1">+1 to attack rolls until long rest.</content>
+  <!-- HD_Status_ShrineBoon_Iron DisplayName -->
+  <content contentuid="h7948a3288fc01d0cb551743a370d2de6gdfd1" version="1">Boon of Iron</content>
+  <!-- HD_Status_ShrineBoon_Iron Description -->
+  <content contentuid="h9198f8be6e3d6bbc975aa51a6bf41443g2c9c" version="1">+1 Armour Class until long rest.</content>
+  <!-- HD_Status_ShrineBoon_Moss DisplayName -->
+  <content contentuid="hd5153b18335f76d237b157152e43affeg1632" version="1">Boon of Moss</content>
+  <!-- HD_Status_ShrineBoon_Moss Description -->
+  <content contentuid="h9cc8548d1d98118b7a1b0de2ea5eb51cg6fa5" version="1">+8 maximum hit points until long rest.</content>
+  <!-- HD_Status_ShrineBoon_Cog DisplayName -->
+  <content contentuid="h3f65d52c3faa2c25ae8ea700bd50a7bfg677d" version="1">Boon of the Cog</content>
+  <!-- HD_Status_ShrineBoon_Cog Description -->
+  <content contentuid="h3bc0addc6b93052b2146253ee41d67afgfd0d" version="1">+3 Initiative until long rest.</content>
+  <!-- HD_Passive_RustfangBite DisplayName -->
+  <content contentuid="h4bf1af4da2ff76f9c08b59f521bc0235g791d" version="1">Rustfang Bite</content>
+  <!-- HD_Passive_RustfangBite Description -->
+  <content contentuid="ha4ab525c0f49456e9f2407bebd871744g7486" version="1">Weapon hits leave the target Corroded (-1 AC) for 2 turns.</content>
+  <!-- HD_Passive_SlagShot DisplayName -->
+  <content contentuid="hf792362c10df500b03f0a07b1229c45fgd412" version="1">Slag Shot</content>
+  <!-- HD_Passive_SlagShot Description -->
+  <content contentuid="h27eaee6f78774818ce646ab037ed4929gc7dc" version="1">Ranged weapon hits deal an extra 1d4 Fire damage.</content>
+  <!-- HD_Passive_Chainbreaker DisplayName -->
+  <content contentuid="h5987a0d3088a9dbcdd37c38cdffea9ebg0eb6" version="1">Chainbreaker</content>
+  <!-- HD_Passive_Chainbreaker Description -->
+  <content contentuid="hdef1f24f95249f5a8b1e775a7abc7680g30af" version="1">Weapon hits against Restrained or Chain-Bound creatures, or constructs, deal an extra 1d6 Force damage.</content>
+  <!-- HD_Passive_IronJailer DisplayName -->
+  <content contentuid="h41687de05d02475a87f48390d4ac47e9gbd63" version="1">Iron Jailer</content>
+  <!-- HD_Passive_IronJailer Description -->
+  <content contentuid="h9cf880feae8513774a2c18324e914d8bgf056" version="1">Your weapon hits against Chain-Bound creatures deal an extra 1d6 Bludgeoning damage, and you have Advantage on Strength saving throws.</content>
+  <!-- HD_Passive_Glowmark DisplayName -->
+  <content contentuid="hc7b09654228804b218627edf5ba82390ge956" version="1">Glowmark</content>
+  <!-- HD_Passive_Glowmark Description -->
+  <content contentuid="h56de5dc443cc5ca157df2464dafb84b1gaa86" version="1">Weapon hits mark the target as Glowmarked for 2 turns.</content>
+  <!-- HD_Passive_Rotwhisper DisplayName -->
+  <content contentuid="h6800763953ee84aa2e360d8793016da1g7d1b" version="1">Rotwhisper</content>
+  <!-- HD_Passive_Rotwhisper Description -->
+  <content contentuid="hfaf41ffce2e64f55dbb0df8fc1498e1bg1e39" version="1">Weapon hits inflict Rotting for 2 turns.</content>
+  <!-- HD_Passive_Sporemother DisplayName -->
+  <content contentuid="hb74f6179f244e787e7b7eea467854a16g806e" version="1">Sporemother</content>
+  <!-- HD_Passive_Sporemother Description -->
+  <content contentuid="hbbdc1468adf36b96df542eb96f7b342cgbee9" version="1">When you kill a creature, spores knit your flesh: Mother's Embrace for 2 turns. Weapon hits inflict Rotting.</content>
+  <!-- HD_Passive_SymbioticRegrowth DisplayName -->
+  <content contentuid="hb4e31fa87bd176f265066e83aa917449gb1e0" version="1">Symbiotic Regrowth</content>
+  <!-- HD_Passive_SymbioticRegrowth Description -->
+  <content contentuid="h0cd7f4c2ba977abe0159f357961d5448g9192" version="1">While below half hit points, regain 1 hit point at the start of your turn.</content>
+  <!-- HD_Passive_SporeThorns DisplayName -->
+  <content contentuid="h46f47a7a52350833d404048282d9e78dg6e8c" version="1">Spore Thorns</content>
+  <!-- HD_Passive_SporeThorns Description -->
+  <content contentuid="hd045a9fc8ec1f2d664c830133721248bgad8b" version="1">When a creature hits you with a melee attack, it becomes Spore-Choked for 1 turn.</content>
+  <!-- HD_Passive_FoundryWarden_Set2 DisplayName -->
+  <content contentuid="hecc09586759b6714854a5247e0ef145dgc5f6" version="1">Foundry-Warden (2 pieces)</content>
+  <!-- HD_Passive_FoundryWarden_Set2 Description -->
+  <content contentuid="h212666776519498b1ecf6d9651f75797gd245" version="1">With 2 Foundry-Warden pieces equipped: +1 Armour Class and +2 Initiative.</content>
+  <!-- HD_Passive_FoundryWarden_Set3 DisplayName -->
+  <content contentuid="hae9c67a659b40bc7b39e2114c8e10b42g965e" version="1">Foundry-Warden (3 pieces)</content>
+  <!-- HD_Passive_FoundryWarden_Set3 Description -->
+  <content contentuid="he89d70adf2688fc6abeaed37b8c07111g4d22" version="1">With all 3 Foundry-Warden pieces equipped: reduce all incoming damage by 2, and creatures that hit you in melee suffer Iron Retort.</content>
+  <!-- HD_Passive_SeedheartCommunion DisplayName -->
+  <content contentuid="hfdd2e8ba0c30db293f46f4ea122861a0g6662" version="1">Seedheart Communion</content>
+  <!-- HD_Passive_SeedheartCommunion Description -->
+  <content contentuid="haeda5d1130ee8bf243eef20d42fb0521g82fa" version="1">At the start of your turn, if you are Poisoned, the poison feeds you instead: regain 3 hit points.</content>
+</contentList>

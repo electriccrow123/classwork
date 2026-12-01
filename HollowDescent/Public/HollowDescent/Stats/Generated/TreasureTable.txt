@@ -1,0 +1,249 @@
+// The Hollow Descent - Treasure tables (Items agent)
+// Format: object category "<I_Stat | T_Table | Gold>",weight,Common,Uncommon,Rare,Epic,Legendary,Divine,Unique
+// Rarity weights mirror HD.LootGen.RarityByDepth (Lua is the runtime source of truth; these tables are the
+// engine-side fallback used by containers/corpses that reference them directly).
+
+new treasuretable "HD_TT_D1_Gear_Common"
+CanMerge 1
+new subtable "1,1"
+object category "I_HD_D1_Weapon_ScrapCleaver",2,0,0,0,0,0,0,0
+object category "I_HD_D1_Weapon_RivetDagger",2,0,0,0,0,0,0,0
+object category "I_HD_D1_Armor_ScrapmailVest",2,0,0,0,0,0,0,0
+object category "I_HD_D1_Armor_SootstainedLeathers",2,0,0,0,0,0,0,0
+object category "I_HD_D1_Armor_RivetedBuckler",2,0,0,0,0,0,0,0
+
+new treasuretable "HD_TT_D1_Gear_Uncommon"
+CanMerge 1
+new subtable "1,1"
+object category "I_HD_D1_Weapon_Rustfang",2,0,0,0,0,0,0,0
+object category "I_HD_D1_Weapon_FoundryMaul",2,0,0,0,0,0,0,0
+object category "I_HD_D1_Weapon_Slagspitter",2,0,0,0,0,0,0,0
+object category "I_HD_D1_Armor_SlagwalkerBoots",2,0,0,0,0,0,0,0
+object category "I_HD_D1_Armor_LinkwardShield",2,0,0,0,0,0,0,0
+object category "I_HD_D1_Armor_OxidizedSaintAmulet",2,0,0,0,0,0,0,0
+object category "I_HD_D1_Armor_CogwheelBand",2,0,0,0,0,0,0,0
+
+new treasuretable "HD_TT_D1_Gear_Rare"
+CanMerge 1
+new subtable "1,1"
+object category "I_HD_D1_Weapon_Chainbreaker",2,0,0,0,0,0,0,0
+object category "I_HD_D1_Weapon_EmberwrightHammer",2,0,0,0,0,0,0,0
+object category "I_HD_D1_Armor_ForgeheartAmulet",2,0,0,0,0,0,0,0
+object category "I_HD_D1_Armor_FoundryWarden_Helm",2,0,0,0,0,0,0,0
+object category "I_HD_D1_Armor_FoundryWarden_Gauntlets",2,0,0,0,0,0,0,0
+object category "I_HD_D1_Armor_FoundryWarden_Cuirass",2,0,0,0,0,0,0,0
+
+new treasuretable "HD_TT_D1_Consumables"
+CanMerge 1
+new subtable "1,1"
+object category "I_HD_Potion_FoundryDraught",3,0,0,0,0,0,0,0
+object category "I_HD_Potion_GreaterFoundryDraught",1,0,0,0,0,0,0,0
+object category "I_HD_Elixir_Ironblood",1,0,0,0,0,0,0,0
+object category "I_HD_Scroll_BindingChain",1,0,0,0,0,0,0,0
+object category "I_HD_Scroll_LanternWard",3,0,0,0,0,0,0,0
+object category "I_HD_Grenade_SlagFlask",3,0,0,0,0,0,0,0
+object category "I_HD_Grenade_RustBomb",1,0,0,0,0,0,0,0
+
+new treasuretable "HD_TT_D1_Gold"
+CanMerge 1
+new subtable "1,1"
+object category "Gold",1,0,0,0,0,0,0,0
+
+new treasuretable "HD_TT_D1_Combat"
+CanMerge 1
+new subtable "1,9;0,11"
+object category "T_HD_TT_D1_Gear_Common",70,0,0,0,0,0,0,0
+object category "T_HD_TT_D1_Gear_Uncommon",25,0,0,0,0,0,0,0
+object category "T_HD_TT_D1_Gear_Rare",5,0,0,0,0,0,0,0
+new subtable "1,1;0,1"
+object category "T_HD_TT_D1_Consumables",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "T_HD_TT_D1_Gold",1,0,0,0,0,0,0,0
+
+new treasuretable "HD_TT_D1_Elite"
+CanMerge 1
+new subtable "1,1"
+object category "T_HD_TT_D1_Gear_Common",0,0,0,0,0,0,0,0
+object category "T_HD_TT_D1_Gear_Uncommon",38,0,0,0,0,0,0,0
+object category "T_HD_TT_D1_Gear_Rare",12,0,0,0,0,0,0,0
+new subtable "1,1;0,1"
+object category "T_HD_TT_D1_Gear_Common",70,0,0,0,0,0,0,0
+object category "T_HD_TT_D1_Gear_Uncommon",38,0,0,0,0,0,0,0
+object category "T_HD_TT_D1_Gear_Rare",12,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "T_HD_TT_D1_Consumables",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "T_HD_TT_D1_Gold",1,0,0,0,0,0,0,0
+
+new treasuretable "HD_TT_D1_Treasure"
+CanMerge 1
+new subtable "2,1;3,1"
+object category "T_HD_TT_D1_Gear_Common",70,0,0,0,0,0,0,0
+object category "T_HD_TT_D1_Gear_Uncommon",32,0,0,0,0,0,0,0
+object category "T_HD_TT_D1_Gear_Rare",10,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "T_HD_TT_D1_Consumables",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "T_HD_TT_D1_Gold",1,0,0,0,0,0,0,0
+new subtable "1,1;0,3"
+object category "I_HD_Object_ShrineToken",1,0,0,0,0,0,0,0
+
+new treasuretable "HD_TT_D1_Boss"
+CanMerge 1
+new subtable "1,1"
+object category "I_HD_D1_Weapon_TheLastLink",1,0,0,0,0,0,0,0
+object category "I_HD_D1_Armor_WardensShackle",1,0,0,0,0,0,0,0
+new subtable "2,1"
+object category "T_HD_TT_D1_Gear_Common",0,0,0,0,0,0,0,0
+object category "T_HD_TT_D1_Gear_Uncommon",0,0,0,0,0,0,0,0
+object category "T_HD_TT_D1_Gear_Rare",5,0,0,0,0,0,0,0
+new subtable "2,1"
+object category "T_HD_TT_D1_Consumables",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_HD_Object_HollowShard",1,0,0,0,0,0,0,0
+new subtable "3,1"
+object category "T_HD_TT_D1_Gold",1,0,0,0,0,0,0,0
+
+new treasuretable "HD_TT_D2_Gear_Common"
+CanMerge 1
+new subtable "1,1"
+object category "I_HD_D1_Weapon_ScrapCleaver",1,0,0,0,0,0,0,0
+object category "I_HD_D1_Weapon_RivetDagger",1,0,0,0,0,0,0,0
+object category "I_HD_D2_Weapon_CapstalkStaff",2,0,0,0,0,0,0,0
+object category "I_HD_D2_Weapon_GravemossBow",2,0,0,0,0,0,0,0
+object category "I_HD_D1_Armor_ScrapmailVest",1,0,0,0,0,0,0,0
+object category "I_HD_D1_Armor_SootstainedLeathers",1,0,0,0,0,0,0,0
+object category "I_HD_D1_Armor_RivetedBuckler",1,0,0,0,0,0,0,0
+object category "I_HD_D2_Armor_CapmossBoots",2,0,0,0,0,0,0,0
+
+new treasuretable "HD_TT_D2_Gear_Uncommon"
+CanMerge 1
+new subtable "1,1"
+object category "I_HD_D1_Weapon_Rustfang",1,0,0,0,0,0,0,0
+object category "I_HD_D1_Weapon_FoundryMaul",1,0,0,0,0,0,0,0
+object category "I_HD_D1_Weapon_Slagspitter",1,0,0,0,0,0,0,0
+object category "I_HD_D2_Weapon_Sporecutter",2,0,0,0,0,0,0,0
+object category "I_HD_D2_Weapon_LanternrootStaff",2,0,0,0,0,0,0,0
+object category "I_HD_D2_Weapon_CryptNeedle",2,0,0,0,0,0,0,0
+object category "I_HD_D1_Armor_SlagwalkerBoots",1,0,0,0,0,0,0,0
+object category "I_HD_D1_Armor_LinkwardShield",1,0,0,0,0,0,0,0
+object category "I_HD_D1_Armor_OxidizedSaintAmulet",1,0,0,0,0,0,0,0
+object category "I_HD_D1_Armor_CogwheelBand",1,0,0,0,0,0,0,0
+object category "I_HD_D2_Armor_LumencapHood",2,0,0,0,0,0,0,0
+object category "I_HD_D2_Armor_SporeweaveCloak",2,0,0,0,0,0,0,0
+
+new treasuretable "HD_TT_D2_Gear_Rare"
+CanMerge 1
+new subtable "1,1"
+object category "I_HD_D1_Weapon_Chainbreaker",1,0,0,0,0,0,0,0
+object category "I_HD_D1_Weapon_EmberwrightHammer",1,0,0,0,0,0,0,0
+object category "I_HD_D2_Weapon_BiolumeLongbow",2,0,0,0,0,0,0,0
+object category "I_HD_D2_Weapon_Rotwhisper",2,0,0,0,0,0,0,0
+object category "I_HD_D2_Armor_DrownedChoirRing",2,0,0,0,0,0,0,0
+object category "I_HD_D2_Armor_MycelialMantle",2,0,0,0,0,0,0,0
+object category "I_HD_D2_Armor_GlowrotGloves",2,0,0,0,0,0,0,0
+object category "I_HD_D2_Armor_SporewardenShield",2,0,0,0,0,0,0,0
+object category "I_HD_D1_Armor_ForgeheartAmulet",1,0,0,0,0,0,0,0
+object category "I_HD_D1_Armor_FoundryWarden_Helm",1,0,0,0,0,0,0,0
+object category "I_HD_D1_Armor_FoundryWarden_Gauntlets",1,0,0,0,0,0,0,0
+object category "I_HD_D1_Armor_FoundryWarden_Cuirass",1,0,0,0,0,0,0,0
+
+new treasuretable "HD_TT_D2_Consumables"
+CanMerge 1
+new subtable "1,1"
+object category "I_HD_Potion_FoundryDraught",3,0,0,0,0,0,0,0
+object category "I_HD_Potion_GreaterFoundryDraught",1,0,0,0,0,0,0,0
+object category "I_HD_Potion_GlowcapTonic",1,0,0,0,0,0,0,0
+object category "I_HD_Elixir_Ironblood",1,0,0,0,0,0,0,0
+object category "I_HD_Elixir_Sporesight",1,0,0,0,0,0,0,0
+object category "I_HD_Scroll_BindingChain",1,0,0,0,0,0,0,0
+object category "I_HD_Scroll_SporeBloom",1,0,0,0,0,0,0,0
+object category "I_HD_Scroll_LanternWard",3,0,0,0,0,0,0,0
+object category "I_HD_Grenade_SlagFlask",3,0,0,0,0,0,0,0
+object category "I_HD_Grenade_RustBomb",1,0,0,0,0,0,0,0
+object category "I_HD_Grenade_SporePod",3,0,0,0,0,0,0,0
+object category "I_HD_Grenade_GraveSalt",1,0,0,0,0,0,0,0
+
+new treasuretable "HD_TT_D2_Gold"
+CanMerge 1
+new subtable "1,1"
+object category "Gold",1,0,0,0,0,0,0,0
+
+new treasuretable "HD_TT_D2_Combat"
+CanMerge 1
+new subtable "1,9;0,11"
+object category "T_HD_TT_D2_Gear_Common",66,0,0,0,0,0,0,0
+object category "T_HD_TT_D2_Gear_Uncommon",26,0,0,0,0,0,0,0
+object category "T_HD_TT_D2_Gear_Rare",6,0,0,0,0,0,0,0
+new subtable "1,1;0,1"
+object category "T_HD_TT_D2_Consumables",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "T_HD_TT_D2_Gold",1,0,0,0,0,0,0,0
+
+new treasuretable "HD_TT_D2_Elite"
+CanMerge 1
+new subtable "1,1"
+object category "T_HD_TT_D2_Gear_Common",0,0,0,0,0,0,0,0
+object category "T_HD_TT_D2_Gear_Uncommon",40,0,0,0,0,0,0,0
+object category "T_HD_TT_D2_Gear_Rare",16,0,0,0,0,0,0,0
+new subtable "1,1;0,1"
+object category "T_HD_TT_D2_Gear_Common",66,0,0,0,0,0,0,0
+object category "T_HD_TT_D2_Gear_Uncommon",40,0,0,0,0,0,0,0
+object category "T_HD_TT_D2_Gear_Rare",16,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "T_HD_TT_D2_Consumables",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "T_HD_TT_D2_Gold",1,0,0,0,0,0,0,0
+
+new treasuretable "HD_TT_D2_Treasure"
+CanMerge 1
+new subtable "2,1;3,1"
+object category "T_HD_TT_D2_Gear_Common",66,0,0,0,0,0,0,0
+object category "T_HD_TT_D2_Gear_Uncommon",34,0,0,0,0,0,0,0
+object category "T_HD_TT_D2_Gear_Rare",13,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "T_HD_TT_D2_Consumables",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "T_HD_TT_D2_Gold",1,0,0,0,0,0,0,0
+new subtable "1,1;0,3"
+object category "I_HD_Object_ShrineToken",1,0,0,0,0,0,0,0
+
+new treasuretable "HD_TT_D2_Boss"
+CanMerge 1
+new subtable "1,1"
+object category "I_HD_D2_Weapon_MyceliaHeartwood",1,0,0,0,0,0,0,0
+object category "I_HD_D2_Armor_SeedheartAmulet",1,0,0,0,0,0,0,0
+new subtable "2,1"
+object category "T_HD_TT_D2_Gear_Common",0,0,0,0,0,0,0,0
+object category "T_HD_TT_D2_Gear_Uncommon",0,0,0,0,0,0,0,0
+object category "T_HD_TT_D2_Gear_Rare",6,0,0,0,0,0,0,0
+new subtable "2,1"
+object category "T_HD_TT_D2_Consumables",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "I_HD_Object_HollowShard",1,0,0,0,0,0,0,0
+new subtable "3,1"
+object category "T_HD_TT_D2_Gold",1,0,0,0,0,0,0,0
+
+new treasuretable "HD_TT_Merchant_Hub"
+CanMerge 1
+new subtable "-1"
+object category "I_HD_Potion_FoundryDraught",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_HD_Potion_FoundryDraught",1,0,0,0,0,0,0,0
+new subtable "-1"
+object category "I_HD_Scroll_LanternWard",1,0,0,0,0,0,0,0
+new subtable "4,1"
+object category "I_HD_Potion_GreaterFoundryDraught",1,0,0,0,0,0,0,0
+object category "I_HD_Potion_GlowcapTonic",1,0,0,0,0,0,0,0
+object category "I_HD_Elixir_Sporesight",1,0,0,0,0,0,0,0
+object category "I_HD_Scroll_LanternWard",1,0,0,0,0,0,0,0
+object category "I_HD_Scroll_BindingChain",1,0,0,0,0,0,0,0
+object category "I_HD_Grenade_SlagFlask",1,0,0,0,0,0,0,0
+object category "I_HD_Grenade_SporePod",1,0,0,0,0,0,0,0
+object category "I_HD_Grenade_GraveSalt",1,0,0,0,0,0,0,0
+object category "I_HD_Object_ShrineToken",1,0,0,0,0,0,0,0
+new subtable "2,1"
+object category "T_HD_TT_D2_Gear_Uncommon",3,0,0,0,0,0,0,0
+object category "T_HD_TT_D2_Gear_Rare",1,0,0,0,0,0,0,0
+new subtable "1,1"
+object category "T_HD_TT_D2_Gold",1,0,0,0,0,0,0,0

@@ -1,0 +1,134 @@
+// The Hollow Descent - Consumables and key items
+// Owner: Items agent. Generated from the item design table; see Design/Items.md.
+// Item display names/descriptions live on RootTemplates (Toolkit); handles are in Localization fragments/Items.xml.
+
+// Consumable effects: BG3 drives use-effects from the RootTemplate's OnUsePeaceActions
+// (UseSpell / Consume action). Each comment below names the HD_ spell that the Toolkit template must cast.
+
+// RootTemplate OnUse action -> UseSpell HD_Shout_Consume_FoundryDraught
+new entry "HD_Potion_FoundryDraught"
+type "Object"
+using "OBJ_Potion_Healing"
+data "ValueOverride" "40"
+data "Weight" "0.1"
+data "UseCosts" "BonusActionPoint:1"
+
+// RootTemplate OnUse action -> UseSpell HD_Shout_Consume_GreaterFoundryDraught
+new entry "HD_Potion_GreaterFoundryDraught"
+type "Object"
+using "OBJ_Potion_Healing"
+data "Rarity" "Uncommon"
+data "ValueOverride" "100"
+data "Weight" "0.1"
+data "UseCosts" "BonusActionPoint:1"
+
+// RootTemplate OnUse action -> UseSpell HD_Shout_Consume_GlowcapTonic
+new entry "HD_Potion_GlowcapTonic"
+type "Object"
+using "OBJ_Potion_Healing"
+data "Rarity" "Uncommon"
+data "ValueOverride" "80"
+data "Weight" "0.1"
+data "UseCosts" "BonusActionPoint:1"
+
+// RootTemplate OnUse action -> UseSpell HD_Shout_Consume_Ironblood
+new entry "HD_Elixir_Ironblood"
+type "Object"
+using "OBJ_Potion_Healing"
+data "Rarity" "Rare"
+data "ValueOverride" "200"
+data "Weight" "0.2"
+data "UseCosts" "ActionPoint:1"
+
+// RootTemplate OnUse action -> UseSpell HD_Shout_Consume_Sporesight
+new entry "HD_Elixir_Sporesight"
+type "Object"
+using "OBJ_Potion_Healing"
+data "Rarity" "Uncommon"
+data "ValueOverride" "120"
+data "Weight" "0.2"
+data "UseCosts" "ActionPoint:1"
+
+// RootTemplate OnUse action -> UseSpell HD_Target_BindingChain
+new entry "HD_Scroll_BindingChain"
+type "Object"
+using "OBJ_Scroll_MagicMissile"
+data "Rarity" "Uncommon"
+data "ValueOverride" "90"
+data "Weight" "0.05"
+
+// RootTemplate OnUse action -> UseSpell HD_Target_SporeBloom
+new entry "HD_Scroll_SporeBloom"
+type "Object"
+using "OBJ_Scroll_MagicMissile"
+data "Rarity" "Uncommon"
+data "ValueOverride" "90"
+data "Weight" "0.05"
+
+// RootTemplate OnUse action -> UseSpell HD_Target_LanternWard
+new entry "HD_Scroll_LanternWard"
+type "Object"
+using "OBJ_Scroll_MagicMissile"
+data "ValueOverride" "50"
+data "Weight" "0.05"
+
+// RootTemplate OnUse action -> UseSpell HD_Projectile_Throw_SlagFlask
+new entry "HD_Grenade_SlagFlask"
+type "Object"
+using "OBJ_Grenade_AlchemistFire"
+data "ValueOverride" "30"
+data "Weight" "0.5"
+
+// RootTemplate OnUse action -> UseSpell HD_Projectile_Throw_RustBomb
+new entry "HD_Grenade_RustBomb"
+type "Object"
+using "OBJ_Grenade_AlchemistFire"
+data "Rarity" "Uncommon"
+data "ValueOverride" "60"
+data "Weight" "0.5"
+
+// RootTemplate OnUse action -> UseSpell HD_Projectile_Throw_SporePod
+new entry "HD_Grenade_SporePod"
+type "Object"
+using "OBJ_Grenade_AlchemistFire"
+data "ValueOverride" "35"
+data "Weight" "0.3"
+
+// RootTemplate OnUse action -> UseSpell HD_Projectile_Throw_GraveSalt
+new entry "HD_Grenade_GraveSalt"
+type "Object"
+using "OBJ_Grenade_AlchemistFire"
+data "Rarity" "Uncommon"
+data "ValueOverride" "60"
+data "Weight" "0.3"
+
+new entry "HD_Object_HollowShard"
+type "Object"
+using "_Item"
+data "Rarity" "Rare"
+data "ValueOverride" "0"
+data "Weight" "0.01"
+
+new entry "HD_Object_WardensRustedKey"
+type "Object"
+using "_Item"
+data "Rarity" "Uncommon"
+data "ValueOverride" "0"
+data "Weight" "0.3"
+data "Unique" "1"
+
+new entry "HD_Object_SporeheartSeed"
+type "Object"
+using "_Item"
+data "Rarity" "Uncommon"
+data "ValueOverride" "0"
+data "Weight" "0.1"
+data "Unique" "1"
+
+new entry "HD_Object_ShrineToken"
+type "Object"
+using "_Item"
+data "Rarity" "Uncommon"
+data "ValueOverride" "25"
+data "Weight" "0.05"
+
